@@ -32,3 +32,6 @@ GGuidotz/whats-going-on, GGuidotz/knock e GGuidotz/smartmemo.
   `if #available(macOS 26, *)` (`glassSurface` in `Theme.swift`). Stato e colore: il colore non è mai l'unico segnale
   (`NoteLabel`, `StatusRow`). Linee guida HIG in `docs/design-interfaccia.md`. Interfaccia in quattro lingue, niente emoji.
 - Repository pubblico: mai dati personali in codice, commenti, esempi o commit.
+- Claude Code (`.claude/`, spiegato in `.claude/README.md`, uguale in tutte le app): guardia privacy prima di ogni
+  modifica e commit, controlli Swift dopo ogni modifica e a fine lavoro, subagent `revisore-swift` da usare prima di
+  consegnare, `/prepara-rilascio`, documentazione Apple via MCP (`sosumi`). Se un hook blocca, correggi; non aggirarlo.
